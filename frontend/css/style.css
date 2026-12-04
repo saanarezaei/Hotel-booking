@@ -1,0 +1,130 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;}
+
+:root {
+    --bg: #FBF6F0;
+    --text: #424242;
+    --accent: #B94220;
+    --line:#E3DED8;
+    --weather:#F4D98A;
+
+    --font-body: "DM Sans" , sans-serif;
+    --font-mono: "DM Mono" , monospace;
+    --font-serif: "Fraunces" , serif;
+}
+
+@font-face {
+    font-family: "DM Sans"; src: url("../assets/fonts/dm-sans/DMSans-VariableFont_opsz,wght.ttf");
+    font-weight: 100 900;
+}
+@font-face {
+    font-family: "DM Mono"; src: url("../assets/fonts/dm-mono/DMMono-Medium.ttf");
+    font-weight: 500;
+}
+@font-face {
+    font-family: "DM Mono"; src: url("../assets/fonts/dm-mono/DMMono-Regular.ttf");
+    font-weight: 400;
+}
+@font-face {
+    font-family: "Fraunces"; src: url("../assets/fonts/fraunces/Fraunces-Italic-VariableFont_SOFT,WONK,opsz,wght.ttf");
+    font-weight: 100 900;
+    font-style: italic;
+}
+@font-face {
+    font-family: "Fraunces"; src: url("../assets/fonts/fraunces/Fraunces-VariableFont_SOFT,WONK,opsz,wght.ttf");
+    font-weight: 100 900;
+    font-style: normal;
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--bg);
+    color: var(--text);
+    display: flex;
+}
+
+.logo {
+    border-bottom: 1px solid var(--line);
+    padding: 10px;
+}
+
+.sidebar {
+    width: 260px;
+    height: 100vh;
+    border-right: 1px solid var(--line);
+    display: flex;
+    flex-direction: column;
+    padding: 16px;
+    text-decoration: none;
+
+}
+.sidebar ul {
+    list-style: none;
+}
+.sidebar nav a.active {
+    background-color: white;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+.sidebar nav a {
+    text-decoration: none;
+    color: var(--text);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 12px;
+    border-radius: 10px;
+    font-size: 15px;
+}
+.sidebar nav a img {
+    width: 20px;
+    height: 20px;
+}
+
+.weather {
+    margin-top: auto;
+    position: relative;
+    overflow: hidden;
+    background-color: var(--weather);
+    border-radius: 14px;
+    padding: 17px;
+}
+
+.weather-sun {
+    position: absolute;
+    top: -25px;
+    right: -13px;
+    width: 72px;
+}
+.weather-title {
+    font-family: var(--font-mono);
+    font-size: 10px;
+    letter-spacing: 0.1;
+}
+.weather .degree {
+    font-family: var(--font-serif);
+    font-size: 32px;
+    line-height: 1.3;
+}
+.weather-decs {
+    font-size: 12px;
+}
+
+.information {
+    margin-top: 20px;
+    padding-top: 14px;
+    border-top: 1px dashed var(--line);
+}
+
+.information p {
+    font-family: var(--font-mono);
+    font-size: 10px;
+    color: #9A9287;
+    letter-spacing: 0.09em;
+    line-height: 1.8;
+}
+
+.main {
+    flex: 1;
+}
