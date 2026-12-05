@@ -127,4 +127,44 @@ body {
 
 .main {
     flex: 1;
+    padding: 32px 40px;
+}
+
+.pageheader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.pageheader p {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    letter-spacing: 0.15;
+    color: #9A9287;
+}
+.pageheader h1{
+    font-family: var(--font-serif);
+    font-size: 44px;
+    font-weight: 400;
+}
+.pageheader h1 span {
+    font-style: italic;
+    color: var(--accent);
+}
+.actions {
+    display: flex;
+    gap: 11px;
+}
+.btn {
+    font-size: 14px;
+    padding: 10px 20px;
+    border: 1px solid var(--line);
+    border-radius: 950px;
+    background-color: transparent;
+    color: var(--text);
+    cursor: pointer;
+}
+.btn-dark {
+    background-color: var(--text);
+    border-color: var(--text);
+    color: white;
 }
