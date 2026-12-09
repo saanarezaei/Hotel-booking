@@ -9,6 +9,7 @@
     --accent: #B94220;
     --line:#E3DED8;
     --weather:#F4D98A;
+    --small-texts: #9A9287;
 
     --font-body: "DM Sans" , sans-serif;
     --font-mono: "DM Mono" , monospace;
@@ -120,7 +121,7 @@ body {
 .information p {
     font-family: var(--font-mono);
     font-size: 10px;
-    color: #9A9287;
+    color: var(--small-texts);
     letter-spacing: 0.09em;
     line-height: 1.8;
 }
@@ -139,7 +140,7 @@ body {
     font-family: var(--font-mono);
     font-size: 12px;
     letter-spacing: 0.15;
-    color: #9A9287;
+    color: var(--small-texts);
 }
 .pageheader h1{
     font-family: var(--font-serif);
@@ -167,4 +168,176 @@ body {
     background-color: var(--text);
     border-color: var(--text);
     color: white;
+}
+
+.receipt { 
+    background-color:#FAF9F5;
+    width: 380px ;
+    padding: 24px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    position: relative;
+    z-index: 1;
+    transform: rotate(-4deg);
+}
+
+.hero {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+    margin: 48px 0;
+}
+.hero-hint {
+    width: 100%;
+    font-family: var(--font-mono);
+    text-align: center;
+    font-size: 11px;
+    color: var(--small-texts);
+    letter-spacing: 0.12em;
+}
+.top {
+    font-family: var(--font-mono);
+    color: var(--small-texts);
+    font-size: 11px;
+    justify-content: space-between;
+    display: flex;
+}
+.receipt h2 {
+    font-family: var(--font-serif);
+    color: var(--text);
+    font-size: 22px;
+    font-weight: 400;
+    padding-bottom: 16px;
+    margin: 8px 0 16px;
+    border-bottom: 1px dashed var(--line);
+}
+.dates {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+}
+.date p:nth-child(1) {
+    font-family: var(--font-mono);
+    color: var(--small-texts);
+    font-size: 10px;
+}
+.date p:nth-child(2) {
+    font-family: var(--font-serif);
+    font-size: 32px;
+    color: var(--text);
+}
+.date p:nth-child(3) {
+    font-family: var(--font-body);
+    font-size: 12px;
+    color: var(--text);
+}
+.charge {
+    border-top: 1px dashed var(--line);
+    padding-top: 16px;
+    list-style: none;
+    margin: 16px 0;
+}
+.charge li {
+    display: flex;
+    font-family: var(--font-body);
+    font-size: 14px;
+    justify-content: space-between;
+    padding: 4px;
+    color: var(--text);
+}
+.total {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid var(--line);
+    padding-top: 16px;
+    font-family: var(--font-mono);
+    font-size: 14px;
+    color: var(--small-texts);
+    letter-spacing: 0.15;
+}
+.total span:last-child {
+    font-family: var(--font-serif);
+    font-size: 26px;
+    color: var(--text);
+}
+.bottom {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 16px;
+    align-items: center;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    color: var(--small-texts);
+    letter-spacing: 0.1;
+}
+
+
+.welcome {
+  position: relative;
+  z-index: 2;
+  transform: rotate(4deg);
+  margin-left: -30px;
+  width: 380px;
+  min-height: 380px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(220deg, #e0733a ,var(--accent));
+  color: #FAF9F5;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(166, 63, 31, 0.3);
+}
+.welcome::before {
+  content: "";
+  position: absolute;
+  top: 16px;
+  left: 20px;
+  right: 20px;
+  border-top: 1px dashed rgba(255, 255, 255, 0.4);
+}
+.welcome > img {
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  width: 40px;
+}
+.welcome > p:first-of-type {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  opacity: 0.8;
+}
+.welcome > p:nth-of-type(2) {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 18px;
+  color: #ffd27a;
+  margin-top: 40px;
+}
+.welcome h2 {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  font-size: 36px;
+  margin: 4px 0 16px;
+}
+.welcome > p:nth-of-type(3) {
+  font-size: 14px;
+  line-height: 1.6;
+  font-family: var(--font-body);
+}
+.room {
+  margin-top: auto;
+}
+.room p:first-child {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  opacity: 0.8;
+  margin-bottom: 14px;
+}
+.room p:last-child {
+  font-family: var(--font-serif);
+  font-size: 22px;
 }
