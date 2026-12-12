@@ -458,3 +458,17 @@ body {
   border-radius: 999px;
   cursor: pointer;
 }
+
+@media print {
+  .sidebar,
+  .pageheader,
+  .welcome,
+  .hero-hint,
+  .info {
+    display: none;
+  }
+  .receipt {
+    transform: none;
+    box-shadow: none;
+  }
+}
