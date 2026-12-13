@@ -25,3 +25,10 @@ calendarBtn.addEventListener("click", function() {
         "&details=Room La Garrigue";
     window.open(encodeURI(url), "_blank");
 });
+
+const menuBtn = document.querySelector(".menu-btn");
+const sidebar = document.querySelector(".sidebar");
+
+menuBtn.addEventListener("click", function () {
+  sidebar.classList.toggle("open");
+});
