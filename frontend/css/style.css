@@ -24,7 +24,7 @@
     --card-w: clamp(300px, 26vw, 420px);
 
     --fs-h1: clamp(30px, 5.5vh, 44px);
-    --fs-welcome: clamp(32px, 5.5vh, 44px);
+    --fs-welcome: clamp(28px, 5vh, 40px);
     --fs-date: clamp(22px, 4vh, 32px);
 }
 
@@ -637,7 +637,7 @@ body {
     align-self: center;
   }
   .welcome {
-    aspect-ratio: 3 / 4;
+    aspect-ratio: 4 / 5;
     min-height: auto;
     margin-left: 0;
     transform: rotate(3deg);

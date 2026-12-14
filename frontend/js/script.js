@@ -1,9 +1,9 @@
-const printBtn = document.querySelector("#print-btn");
+const printBtn = document.querySelector(".print-btn");
 printBtn.addEventListener("click", function (){window.print();});
 
 
-const copyBtn = document.querySelector("#copy-btn");
-const password = document.querySelector("#wifi-password");
+const copyBtn = document.querySelector(".copy-btn");
+const password = document.querySelector(".wifi-password");
 copyBtn.addEventListener("click", function(){
     navigator.clipboard.writeText(password.textContent).then(function(){
         copyBtn.textContent = "COPIED";
@@ -14,7 +14,7 @@ copyBtn.addEventListener("click", function(){
 });
 
 
-const calendarBtn = document.querySelector("#calendar-btn");
+const calendarBtn = document.querySelector(".calendar-btn");
 calendarBtn.addEventListener("click", function() {
     const url =
         "https://calendar.google.com/calendar/render?action=TEMPLATE" +
