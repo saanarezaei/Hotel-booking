@@ -1,21 +1,21 @@
 const printBtn = document.querySelector(".print-btn");
-printBtn.addEventListener("click", function (){window.print();});
+printBtn.addEventListener("click", function () { window.print(); });
 
 
 const copyBtn = document.querySelector(".copy-btn");
 const password = document.querySelector(".wifi-password");
-copyBtn.addEventListener("click", function(){
-    navigator.clipboard.writeText(password.textContent).then(function(){
+copyBtn.addEventListener("click", function () {
+    navigator.clipboard.writeText(password.textContent).then(function () {
         copyBtn.textContent = "COPIED";
-        setTimeout(function() {
-            copyBtn.textContent ="COPY";
+        setTimeout(function () {
+            copyBtn.textContent = "COPY";
         }, 1500);
     });
 });
 
 
 const calendarBtn = document.querySelector(".calendar-btn");
-calendarBtn.addEventListener("click", function() {
+calendarBtn.addEventListener("click", function () {
     const url =
         "https://calendar.google.com/calendar/render?action=TEMPLATE" +
         "&hl=en" +
@@ -30,5 +30,5 @@ const menuBtn = document.querySelector(".menu-btn");
 const sidebar = document.querySelector(".sidebar");
 
 menuBtn.addEventListener("click", function () {
-  sidebar.classList.toggle("open");
+    sidebar.classList.toggle("open");
 });
